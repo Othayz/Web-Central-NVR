@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central NVR WiFi - O NVR Definitivo para Desktop Linux</title>
+    <meta name="description" content="Aplicativo desktop profissional para Linux projetado para descoberta de rede, streaming de vídeo de baixa latência com aceleração por hardware e controle PTZ.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="assets/icons/logo.png" alt="Central NVR WiFi Logo" class="logo-img">
+                <span>Central NVR WiFi</span>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="#features">Recursos</a>
+                <a href="#prints">Interface</a>
+                <a href="#download" class="btn-primary-sm">Download</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge">Lançamento v1.1.0</div>
+                    <h1>Monitoramento Profissional <span>Nativo para Linux</span></h1>
+                    <p>Desempenho extremo e baixa latência com aceleração via hardware (VA-API). Descubra, gerencie e controle câmeras IP e NVRs ONVIF diretamente do seu desktop.</p>
+                    <div class="hero-cta">
+                        <a href="#download" class="btn-primary">Baixar Agora</a>
+                        <a href="https://github.com/Othayz/central-nvr-wifi" target="_blank" class="btn-secondary">
+                            Ver no GitHub
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="assets/images/print1.png" alt="Interface Principal do Central NVR WiFi" class="hero-image">
+                    <div class="glow-effect"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Desempenho e Tecnologia</h2>
+                    <p>Arquitetura robusta projetada exclusivamente para o ecossistema Linux.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card reveal">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Aceleração VA-API</h3>
+                        <p>Decodificação de vídeo direto na GPU, aliviando o processador e garantindo máximo desempenho em múltiplas telas.</p>
+                    </div>
+                    <div class="feature-card reveal delay-1">
+                        <div class="feature-icon">🔒</div>
+                        <h3>100% Local e Privado</h3>
+                        <p>Zero dependência de servidores externos ou nuvem. Suas imagens e dados trafegam exclusivamente na sua rede local.</p>
+                    </div>
+                    <div class="feature-card reveal delay-2">
+                        <div class="feature-icon">🌐</div>
+                        <h3>Padrão Universal ONVIF</h3>
+                        <p>Suporte completo ao protocolo global de CFTV, garantindo integração imediata com as principais câmeras IP e NVRs do mercado.</p>
+                    </div>
+                    <div class="feature-card reveal">
+                        <div class="feature-icon">🐧</div>
+                        <h3>Otimizado para Linux</h3>
+                        <p>Desenvolvido do zero para rodar perfeitamente em distribuições como Ubuntu, Mint, Fedora, utilizando empacotamento nativo.</p>
+                    </div>
+                    <div class="feature-card reveal delay-1">
+                        <div class="feature-icon">📡</div>
+                        <h3>Estabilidade de Rede</h3>
+                        <p>Algoritmos inteligentes de reconexão e gestão de buffer garantem transmissões contínuas mesmo em redes Wi-Fi instáveis.</p>
+                    </div>
+                    <div class="feature-card reveal delay-2">
+                        <div class="feature-icon">🔋</div>
+                        <h3>Consumo Eficiente</h3>
+                        <p>Foco extremo em baixo uso de memória e processos otimizados para que você possa monitorar sem travar seu desktop.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- App Functions Detail Section -->
+        <section id="prints" class="functions-detail">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Controle Total na sua Mão</h2>
+                    <p>Conheça as principais ferramentas da interface que facilitam o seu monitoramento diário.</p>
+                </div>
+                <div class="functions-grid">
+                    <div class="function-item reveal">
+                        <div class="function-content">
+                            <h3>🔍 Varredura Inteligente</h3>
+                            <p>Um clique para encontrar todos os dispositivos na sua rede. O aplicativo mapeia IPs e portas automaticamente, dispensando configurações manuais complexas.</p>
+                        </div>
+                    </div>
+                    <div class="function-item reveal delay-1">
+                        <div class="function-content">
+                            <h3>🎯 Controle PTZ Preciso</h3>
+                            <p>Utilize o D-Pad interativo para ajustar Pan, Tilt e Zoom. Salve suas posições favoritas como Presets e retorne o foco instantaneamente para áreas críticas.</p>
+                        </div>
+                    </div>
+                    <div class="function-item reveal delay-2">
+                        <div class="function-content">
+                            <h3>⏱️ Linha do Tempo Visual</h3>
+                            <p>Navegue pelas últimas 24 horas de gravação através de uma barra de tempo intuitiva, com marcadores visuais para eventos de movimento e alertas configurados.</p>
+                        </div>
+                    </div>
+                    <div class="function-item reveal">
+                        <div class="function-content">
+                            <h3>🔲 Gestão de Mosaicos</h3>
+                            <p>Alterne rapidamente entre layouts de 1x1, 2x2 ou 3x3. Organize agrupamentos de câmeras por setor e maximize imagens individuais com um duplo clique.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Install Section -->
+        <section id="download" class="download">
+            <div class="container">
+                <div class="download-box reveal">
+                    <h2>Pronto para instalar?</h2>
+                    <p>Empacotamento nativo com estrutura padrão para Linux.</p>
+                    <div class="download-options">
+                        <div class="os-card">
+                            <h3>Debian / Ubuntu / Mint</h3>
+                            <a href="https://github.com/Othayz/central-nvr-wifi/releases" target="_blank" class="btn-primary">Baixar .deb</a>
+                        </div>
+                        <div class="os-card">
+                            <h3>Fedora / RHEL / Bazzite</h3>
+                            <a href="https://github.com/Othayz/central-nvr-wifi/releases" target="_blank" class="btn-primary">Baixar .rpm</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="assets/icons/logo.png" alt="Central NVR Logo" class="logo-img-small">
+                    <span>Central NVR WiFi</span>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <a href="https://github.com/Othayz/central-nvr-wifi" target="_blank">Código Fonte (GitHub)</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
