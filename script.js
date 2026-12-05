@@ -2,17 +2,30 @@
 const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
 const navLinks = document.querySelector('.nav-links');
 
+function setMenuOpen(isOpen) {
+    mobileMenuToggle.classList.toggle('active', isOpen);
+    navLinks.classList.toggle('active', isOpen);
+    mobileMenuToggle.setAttribute('aria-expanded', String(isOpen));
+    mobileMenuToggle.setAttribute('aria-label', isOpen ? 'Fechar menu' : 'Abrir menu');
+}
+
 mobileMenuToggle.addEventListener('click', () => {
-    mobileMenuToggle.classList.toggle('active');
-    navLinks.classList.toggle('active');
+    setMenuOpen(!navLinks.classList.contains('active'));
 });
 
 // Fechar menu mobile ao clicar em um link
 document.querySelectorAll('.nav-links a').forEach(link => {
     link.addEventListener('click', () => {
-        mobileMenuToggle.classList.remove('active');
-        navLinks.classList.remove('active');
+        setMenuOpen(false);
     });
+});
+
+// Fechar menu mobile com a tecla Esc
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && navLinks.classList.contains('active')) {
+        setMenuOpen(false);
+        mobileMenuToggle.focus();
+    }
 });
 
 // Scroll Reveal Animation
