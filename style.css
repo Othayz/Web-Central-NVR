@@ -263,8 +263,13 @@ a {
     perspective: 1000px;
 }
 
+.hero-image-wrapper picture {
+    display: contents;
+}
+
 .hero-image {
     width: 100%;
+    height: auto;
     border-radius: 12px;
     border: 1px solid var(--border-color);
     box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
