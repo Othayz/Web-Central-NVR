@@ -30,10 +30,13 @@ function checkReveal() {
     });
 }
 
+document.documentElement.classList.add('js');
+
 // Escutar evento de scroll
 window.addEventListener('scroll', checkReveal);
 // Checar assim que a página carregar
 window.addEventListener('load', checkReveal);
+checkReveal();
 
 // Navbar Scroll Effect
 const navbar = document.querySelector('.navbar');
