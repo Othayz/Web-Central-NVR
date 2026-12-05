@@ -18,35 +18,34 @@ document.querySelectorAll('.nav-links a').forEach(link => {
 // Scroll Reveal Animation
 const revealElements = document.querySelectorAll('.reveal');
 
-function checkReveal() {
-    const windowHeight = window.innerHeight;
-    const revealPoint = 100;
-    
-    revealElements.forEach(element => {
-        const revealTop = element.getBoundingClientRect().top;
-        if (revealTop < windowHeight - revealPoint) {
-            element.classList.add('active');
-        }
-    });
-}
-
 document.documentElement.classList.add('js');
 
-// Escutar evento de scroll
-window.addEventListener('scroll', checkReveal);
-// Checar assim que a página carregar
-window.addEventListener('load', checkReveal);
-checkReveal();
+if ('IntersectionObserver' in window) {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { rootMargin: '0px 0px -100px 0px' });
+
+    revealElements.forEach(element => revealObserver.observe(element));
+} else {
+    revealElements.forEach(element => element.classList.add('active'));
+}
 
 // Navbar Scroll Effect
 const navbar = document.querySelector('.navbar');
+let isNavbarScrolled = false;
 
-window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) {
-        navbar.style.background = 'rgba(11, 14, 20, 0.9)';
-        navbar.style.boxShadow = '0 4px 30px rgba(0, 0, 0, 0.5)';
-    } else {
-        navbar.style.background = 'rgba(21, 26, 34, 0.7)';
-        navbar.style.boxShadow = 'none';
+function updateNavbarState() {
+    const shouldBeScrolled = window.scrollY > 50;
+    if (shouldBeScrolled !== isNavbarScrolled) {
+        isNavbarScrolled = shouldBeScrolled;
+        navbar.classList.toggle('scrolled', shouldBeScrolled);
     }
-});
+}
+
+window.addEventListener('scroll', updateNavbarState, { passive: true });
+updateNavbarState();
