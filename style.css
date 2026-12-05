@@ -618,3 +618,29 @@ footer {
         width: 100%;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .js .reveal,
+    .js .reveal.active {
+        opacity: 1;
+        transform: none;
+    }
+
+    .hero-image,
+    .hero-image:hover,
+    .feature-card:hover,
+    .function-item:hover,
+    .os-card:hover,
+    .btn-primary:hover {
+        transform: none;
+    }
+}
